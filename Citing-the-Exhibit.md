@@ -19,29 +19,3 @@ https://style.mla.org/citing-wall-text/
 https://apastyle.apa.org/style-grammar-guidelines/references/examples/artwork-references
 
 `[Plaque with background information about anime translations]. (n.d.). The Anime Museum.`
-
-# Exhibition Names Quick Reference
-
-## Main Room 
-### Anime Prop Replicas:
-- Code Geass
-- Violet Evergarden
-- Steins;Gate
-- Demon Slayer
-- K-On!
-- Fate
-
-## Back Room
-### Your Name
-
-## Outside
-### Animation Highlights:
-- Fireball
-- I Am Curious
-- Awakening
-- Gender Equality
-### Musical Highlight:
-- Beyond the Violet Sky
-### Translations:
-- SAO II Opening, a Fan Subbing "Magnum Opus"
-- Ghost Stories Official Dubbing
